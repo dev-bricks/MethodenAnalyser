@@ -575,13 +575,13 @@ Ein kanonisches Level 1 SBOM-Inventar wird zweifach geführt:
 | **[MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser)** | `dev-bricks` | Statischer Python Code- und Methoden-Analyser mit GUI & CLI |
 | **[CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex)** | `dev-bricks` | System-Hygiene und Wartung für KI-Agenten |
 | **[app-rotator](https://github.com/dev-bricks/app-rotator)** | `dev-bricks` | Desktop-Fokus und Anwendungsrotations-Manager |
-| **[lock-master](https://github.com/ellmos-ai/lock-master)** | `ellmos-ai` | Prozessübergreifendes Lock- und Concurrency-System |
-| **[clutch](https://github.com/ellmos-ai/clutch)** | `ellmos-ai` | Lokale LLM-Orchestrierung und Prompt-Ausführung |
+| **[lock-master](https://github.com/open201miles/lock-master)** | `ellmos-ai` | Prozessübergreifendes Lock- und Concurrency-System |
+| **[clutch](https://github.com/open201miles/clutch)** | `ellmos-ai` | Lokale LLM-Orchestrierung und Prompt-Ausführung |
 | **[assistant-core](https://github.com/ellmos-ai/assistant-core)** | `ellmos-ai` | Threadsichere Persistenz und Nachrichtenspeicher |
-| **[decision-clicker](https://github.com/ellmos-ai/decision-clicker)** | `ellmos-ai` | Lokales Governance- und Entscheidungs-Register |
-| **[policy-registry](https://github.com/ellmos-ai/policy-registry)** | `ellmos-ai` | Deklarative Richtliniendurchsetzung |
-| **[ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp)** | `ellmos-ai` | MCP-Server für AST-Refactorings und Code-Intelligenz |
-| **[ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp)** | `ellmos-ai` | MCP-Server für sichere Dateisystem-Operationen |
+| **[decision-clicker](https://github.com/open201miles/decision-clicker)** | `ellmos-ai` | Lokales Governance- und Entscheidungs-Register |
+| **[policy-registry](https://github.com/open201miles/policy-registry)** | `ellmos-ai` | Deklarative Richtliniendurchsetzung |
+| **[ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp)** | `ellmos-ai` | MCP-Server für AST-Refactorings und Code-Intelligenz |
+| **[ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp)** | `ellmos-ai` | MCP-Server für sichere Dateisystem-Operationen |
 | **[ExplorerPro](https://github.com/file-bricks/ExplorerPro)** | `file-bricks` | Moderner Dateimanager mit Duplikat-Erkennung |
 | **[ProFiler](https://github.com/file-bricks/ProFiler)** | `file-bricks` | Dokumentenkategorisierer mit PII-Schwärzung |
 | **[FormularErstellen](https://github.com/doc-bricks/FormularErstellen)** | `doc-bricks` | Deterministischer Formular- und Fragebogengenerator |
